@@ -4,6 +4,47 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.4.0] - 2026-12-15
+
+### Added
+
+- **Library tab.** Translated chapters are filed by series title as a grid of covers (using
+  Kazetsumi covers or custom covers per title). Long-press to select titles and export them together
+  as a ZIP or PDF, or delete them. Chapters from Kazetsumi save under `"Series - Chapter"`, and
+  History cards show series names.
+- **Keyless machine translation.** Added **DeepL** and **Yandex** alongside **Google Translate**
+  and **Bing** as separate no-key providers backed by on-device OCR; they fall back to one another
+  before any keyed provider.
+- **Queue while running & live status.** Drop or share more files while a translation is already
+  running (including sharing images while the app is open), watch running progress from any tab,
+  and view a concise **Summary** in the translation log.
+- **Font picker & more comic fonts.** Pick the default lettering font with a live preview directly
+  from the Font chip on Translate, and choose from 17 bundled OFL/Apache comic fonts (**Dekko**
+  by default; **Balsamiq Sans** improved for narrow bubbles; Manga Temple removed).
+- **Script notice.** Pages in scripts that on-device OCR cannot read (such as Cyrillic, Arabic, or
+  Thai) trigger a warning suggesting Vision mode.
+
+### Changed
+
+- **Soft Monochrome UI & Settings hub.** Default Soft Monochrome theme (with Pure Black toggle and
+  colour presets), **Google Sans Flex** typography, centred Translate empty state, graded corner
+  radii, a searchable 5-category Settings hub, tidier LiteRT settings/logs, and one-tap History
+  delete with Undo.
+- **Welcome tour.** Offers **Google Gemini** first (recommended, with a link to Google AI Studio)
+  and **DeepL, no key** (with a clear accuracy note) as the keyless option. OpenAI-compatible
+  services are grouped cleanly in the provider pickers.
+
+### Fixed
+
+- **Detection & OCR.** Touching speech balloons split cleanly, thin art specks are dropped, sound
+  effects stay separate, duplicate free-text boxes matching bubbles are dropped, Latin text is
+  re-read with the Latin OCR model, and one stray non-Latin character no longer overrides a bubble's
+  font.
+- **Security & reliability.** Secrets are masked in logs; Gemini API keys are sent in headers
+  instead of URLs and thinking parts are skipped; failed OCR retry calls no longer mark bubbles
+  `SKIP`; stale connection tests are cancelled when switching providers; CBZ extraction bounds
+  entry sizes and cleans up temporary files.
+
 ## [v3.3.1] - 2026-12-05
 
 ### Fixed

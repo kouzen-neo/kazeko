@@ -41,13 +41,15 @@ Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan ko
 - **Format Input Lengkap**: Terjemahkan gambar tunggal, folder penuh, seleksi banyak gambar sekaligus, arsip (ZIP / CBZ / EPUB), hingga dokumen PDF — dengan sistem **PDF masuk → PDF terjemahan keluar**.
 - **100% Offline AI di Perangkat (Google LiteRT)**: Terjemahkan tanpa internet dan tanpa API Key menggunakan akselerasi native GPU Adreno OpenCL (Gemma 4, Qwen 3, Gemma 3).
 - **Dukungan Cloud LLM Luas**: Google Gemini, Anthropic (Claude), OpenAI (GPT), OpenRouter, Zen, OpenCode Go, atau endpoint custom OpenAI-compatible mana pun (Ollama, LM Studio, LocalAI, vLLM).
+- **Google Translate, Bing, DeepL, dan Yandex (tanpa key)**: OCR di perangkat, lalu terjemahan mesin; semuanya saling jadi cadangan, lalu provider mana pun yang punya key. Cepat, tapi tanpa konteks cerita. Panduan awal menawarkan Google Gemini terlebih dahulu dan DeepL sebagai pilihan tanpa key (kurang akurat). Ini endpoint web gratis, bukan API resmi.
 - **Deteksi Balon dan Teks di Perangkat**: Kazeru Fast (sudah ada di aplikasi) atau Kazeru Accurate (unduhan 18 MB) menemukan balon kata dan teks di luar balon sekaligus, langsung di HP. Detektor YOLO lama, Kazeru Old, jadi unduhan opsional 52 MB.
-- **Multi-Script Local OCR**: Pengenalan teks Google ML Kit untuk Bahasa Jepang, Latin, Korea, dan Mandarin dengan kemampuan deteksi area teks bebas.
+- **Multi-Script Local OCR**: Pengenalan teks Google ML Kit untuk Bahasa Jepang, Latin, Korea, dan Mandarin dengan kemampuan deteksi area teks bebas. Halaman dalam aksara lain (Sirilik, Arab, Thai) terdeteksi setelah selesai dan memunculkan saran mode Vision.
 - **Tipografi Cerdas & Inpainting**: Inpainting OpenCV multi-core tanpa jeda, pembungkusan teks kurva elips diamond, perataan vertikal optik, dan pemenggalan suku kata otomatis.
 - **Reader & Editor Touch-up Bawaan**: Baca hasil per halaman atau scroll vertikal ala webtoon, dan ketuk balon kata mana pun untuk mengedit teks secara langsung.
 - **Editor Touch-up untuk HP**: Enam alat (Select, Brush, Inpaint, Text, Bubble, Picture) dengan panel ringkas yang bisa di-scroll. Hapus teks atau kembalikan gambar asli dengan kuas, atau kembalikan satu halaman sekaligus; gambar balon kata dengan ekor yang bisa ditarik; tambahkan gambar lalu atur crop, putar, transparansi, dan urutannya terhadap teks (PRO).
 - **Halaman Manual**: Lettering halaman tanpa menerjemahkan: pilih gambar dari Gallery atau Files, atau PDF, CBZ, ZIP, EPUB, lalu pindah antar halaman dengan panah yang otomatis menyimpan.
-- **Font Kustom**: Impor font `.ttf`, `.otf`, `.ttc` atau `.woff`, atau ZIP berisi font (folder dan ZIP di dalamnya ikut dicari), dan pilih per balon atau sebagai font default untuk hasil terjemahan.
+- **Font**: 17 font komik bawaan (lisensi OFL atau Apache, Dekko sebagai bawaan). Pilih font dari chip Font di layar Terjemah (berlaku untuk file tunggal maupun batch) dengan pratinjau langsung, atau per balon di editor. Impor font `.ttf`, `.otf`, `.ttc` atau `.woff`, atau ZIP berisi font (folder dan ZIP di dalamnya ikut dicari).
+- **Library**: chapter terjemahan dikelompokkan berdasarkan judul sebagai grid sampul. Chapter yang dikirim dari Kazetsumi mempertahankan judul manga, nama chapter, dan sampulnya; hasil lain masuk sesuai nama yang kamu berikan di Riwayat. Sampul apa pun bisa diganti dengan gambar sendiri. Tekan lama untuk memilih judul, lalu ekspor sekaligus menjadi satu ZIP atau PDF, atau hapus. Di Riwayat, hasil dari Kazetsumi menampilkan judul manga (atau nama chapter bila tanpa judul), hasil lain menampilkan "Batch" beserta waktunya, dan satu halaman menampilkan nama filenya. Chapter dari Kazetsumi disimpan di Download/KZKT dalam folder "Seri - Chapter" alih-alih tanggal.
 - **Pembaca PDF Instan**: Membuka dokumen PDF terjemahan berukuran besar secara lazy-load per halaman tanpa waktu tunggu.
 - **Glosarium & Memory Terjemahan**: Kamus istilah kustom untuk menjaga konsistensi nama karakter dan istilah khusus.
 - **Background Worker & Auto-Updater**: Proses translasi tetap berjalan di latar belakang via WorkManager, dilengkapi pemeriksa update otomatis dari GitHub Releases.
@@ -100,9 +102,9 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 - **Kredensial Terenkripsi**: Semua API Key dan token disimpan terenkripsi di perangkat menggunakan Android Keystore dan enkripsi perangkat keras AES-GCM.
 - **Privasi Total**: Saat menggunakan provider LiteRT, deteksi di perangkat, dan OCR lokal, seluruh pemrosesan data berlangsung 100% di perangkat Anda tanpa lalu lintas jaringan.
 
-
 ---
 
 ## Komunitas
 
 Pertanyaan, bug dan ide: [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook](https://www.facebook.com/yannkiniku).
+

@@ -41,13 +41,15 @@ Kazeko is a native Android application for automatic manga and comic translation
 - **Wide Input Formats**: Translate single images, whole folders, multi-image selections, archives (ZIP / CBZ / EPUB), and PDF documents — with **PDF in → translated PDF out**.
 - **100% Offline On-Device AI (Google LiteRT)**: Translate without internet or API keys using native Qualcomm Adreno OpenCL GPU acceleration (Gemma 4, Qwen 3, Gemma 3).
 - **Multi-Cloud LLM Support**: Google Gemini, Anthropic (Claude), OpenAI (GPT), OpenRouter, Zen, OpenCode Go, or any custom OpenAI-compatible endpoint (Ollama, LM Studio, LocalAI, vLLM).
+- **Google Translate, Bing, DeepL, and Yandex (no key)**: on-device OCR, then machine translation; they back each other up, then any provider with a key. Fast, but without the story's context. The welcome tour offers Google Gemini first and DeepL as the choice without a key (less accurate). These are free web endpoints, not official APIs.
 - **On-Device Bubble and Text Detection**: Kazeru Fast (in the app) or Kazeru Accurate (18 MB download) finds speech bubbles and text outside them in one pass, on the phone. The earlier YOLO detector, Kazeru Old, is an optional 52 MB download.
-- **Multi-Script Local OCR**: ML Kit text recognition for Japanese, Latin, Korean, and Chinese with free-text region detection.
+- **Multi-Script Local OCR**: ML Kit text recognition for Japanese, Latin, Korean, and Chinese with free-text region detection. Pages in other scripts (Cyrillic, Arabic, Thai) are detected after the run and a notice suggests Vision mode.
 - **Intelligent Typography & Inpainting**: Multi-core lock-free OpenCV inpainting with diamond-shaped elliptical text wrapping, optical vertical centering, and syllable hyphenation.
 - **In-App Reader & Touch-up Editor**: View translated results in single-page or continuous webtoon mode, and tap any bubble to edit text directly.
 - **Touch-up Editor for Phones**: Six tools (Select, Brush, Inpaint, Text, Bubble, Picture) with compact panels that scroll. Inpaint or restore the original with a brush, or restore the whole page at once; draw speech bubbles with a draggable tail; add pictures and crop, rotate, fade or reorder them against the text (PRO).
 - **Manual Pages**: Letter pages by hand without translating: pick images from Gallery or Files, or a PDF, CBZ, ZIP or EPUB, and move between the pages with arrows that save as you go.
-- **Custom Fonts**: Import `.ttf`, `.otf`, `.ttc` or `.woff` fonts, or a ZIP bundle of them (folders and ZIPs inside are searched), and pick them per bubble or as the default for translated pages.
+- **Fonts**: 17 bundled comic fonts (OFL or Apache licensed, Dekko by default). Pick the lettering font from the Font chip on the Translate screen (it applies to single files and batches) with a live preview, or per bubble in the editor. Import `.ttf`, `.otf`, `.ttc` or `.woff` fonts, or a ZIP bundle of them (folders and ZIPs inside are searched).
+- **Library**: translated chapters filed by title as a grid of covers. Chapters sent from Kazetsumi keep their manga title, chapter name and cover; other runs are filed by the name you give them in History. Any cover can be replaced with a picture of your own. Long-press a title to select titles, then export them as one ZIP or PDF, or delete them. In History, runs from Kazetsumi show the manga title (or the chapter when no title was sent), and other runs show "Batch" and their time; a single page shows its file name. Chapters from Kazetsumi are saved in Download/KZKT under "Series - Chapter" instead of the date.
 - **Instant PDF Reader**: Lazy-loaded page-by-page rendering for large translated PDF documents. Translated PDF pages can be edited from the reader and the PDF is rebuilt.
 - **Glossary & Translation Memory**: Custom terminology dictionary to enforce character names and recurring terms.
 - **Background Worker & Auto-Updater**: Translations continue in the background via WorkManager, with built-in auto-update checking for new GitHub releases.
@@ -111,9 +113,9 @@ Kazeko is made possible by open-source technologies and community projects:
 - [ONNX Runtime](https://onnxruntime.ai/) for the detectors and LaMa.
 - [Google ML Kit](https://developers.google.com/ml-kit) for text recognition.
 
-
 ---
 
 ## Community
 
 Questions, bugs and ideas: [Discord](https://discord.gg/ghD2aAU6nM) or [Facebook](https://www.facebook.com/yannkiniku).
+
