@@ -4,6 +4,69 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.5.0] - 2026-12-23
+
+### Added
+
+- **Project files (`.kz`).** Select pages in History or titles in the Library and tap **Project** to
+  save them as one file with every text box, bubble and picture still editable. Kazeru on a computer
+  opens it, and Kazeko opens the ones from Kazeru: pick the file under Manual > Files, or use
+  "Open with" in a file manager. Files from older Kazeru versions (`.kzrs`) open too. What Kazeko
+  cannot show (text effects, letter case, some bubble shapes and lines) is kept for the way back.
+- **Continue after an interruption.** After a run that was cut off, **Continue** does the pages that
+  are left and saves them into the same folder. A page that is tried again keeps its place in the chapter.
+
+### Changed
+
+- **Lettering in more languages.** Chinese, Japanese and Thai break lines by their own rules, long
+  words are split by the rules of their language, brackets and dashes stand upright in Japanese columns,
+  Arabic lines with formatting run from right to left, and Russian keeps the comic font you chose.
+- **Sharper and smaller PDFs.** An A4 page is read at 1447 x 2048 instead of 893 x 1263 and long strips
+  are no longer squeezed. Translated PDFs are several times smaller, and editing one page leaves the
+  others exactly as they are.
+- **Welcome guide.** Google Translate is the choice without a key, because DeepL often turned the first
+  request down. When the test fails, it says that a translation goes on with the other translators.
+- **Current models.** The defaults of Anthropic, OpenRouter, Zen and OpenCode Go had been removed by
+  those services; saved choices of them use the new ones.
+
+### Fixed
+
+- **Pages nobody translated are marked as failed**, with the reason, instead of being saved untranslated
+  and counted as done. Pages without text are saved with the others.
+- **Translators.**
+  - When a model fails, only free models of the same service take over, never one that costs more.
+  - A used-up daily quota is no longer waited for: the next translator takes over at once.
+  - The Anthropic model picked in Settings is the one that translates.
+  - Settings a model does not accept are left out, a refused answer says why, and custom addresses with
+    a version of their own (`/v4`) work.
+  - Requests per minute and the dialogue sent along hold for the whole run.
+- **Pages of the same name.** `001.jpg` of two folders are two pages now; the wrong picture could be
+  saved. Two chapters never share a folder.
+- **History, Library and settings.** Translating a page into a second language keeps the first one, a
+  chapter that was translated twice shows each page once, and a damaged file or backup no longer costs
+  the rest of your data. Your own styles, names and covers survive updates.
+- **Editor.**
+  - Saving while the original text is shown saves the translation, and a page that cannot be saved
+    stays open with your changes.
+  - Undo takes back typed text too and has no empty steps.
+  - Boxes follow the finger on slow drags, also when zoomed in, and cannot leave the page. Circling text
+    at the edge of the page no longer closes the app.
+  - Translating a box again uses the glossary and translators of the settings, and leaves the box as it
+    was when it fails.
+  - A page opens as it was lettered, with the text size and colour set in Settings.
+  - The eraser with "stay inside the bubble" takes off only its own stroke.
+- **Cleaner erasing** with Kazeru Fast and Accurate: letters go whole and with their outline, and a name
+  tag beside a bubble keeps its text. Large areas need much less memory.
+- **Reader.** In webtoon mode, Edit, Retry and Share act on the page you are looking at.
+- **Opening files.** One damaged page no longer costs the whole CBZ, ZIP or project, EPUB pages come in
+  the order of the book, sharing many pages no longer freezes the app, and a locked PDF says that it is
+  locked.
+- **Downloads.** A model download that Android stopped goes on from where it was, and a damaged model or
+  app update is fetched again instead of being used.
+- **On-device AI.** When the GPU refuses a model, it stays on the CPU instead of loading twice.
+- **Saving.** Pages keep the format their name says, a save that fails leaves no empty file behind, and
+  saving edits works on Android 8 and 9.
+
 ## [v3.4.0] - 2026-12-15
 
 ### Added
