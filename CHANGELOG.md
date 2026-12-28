@@ -4,6 +4,48 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.5.5] - 2026-12-29
+
+### Added
+
+- **Offline translation:** Google Translate on the phone (ML Kit), without internet, key or limit. Download its
+  languages in Settings > Translation. It takes over when no other translator answers, and History shows which
+  pages it did; tap Retry in the reader to translate them again online. It can also be chosen as
+  the provider, in Settings or in the welcome tour, which downloads the languages too.
+- **Automatic fonts.** With an AI translator, bubbles can take a font that fits how the line is said:
+  serious, shouting, sad, thoughts or horror. Off at first; turn it on and choose each font, imported ones
+  too, in Settings > Detection & Rendering > Automatic fonts. A page uses four fonts at most.
+- **Five fonts:** Caveat Brush, Creepster, Grenze Gotisch, Share Tech Mono and Sriracha.
+- **All capitals:** Settings > Detection & Rendering letters every translation in capitals, like most printed
+  comics. Off at first. In the editor it can be switched for one box or for several.
+- **Boxes to check:** a chapter in History and the reader say how many boxes need a look: text that does not
+  fit, is missing, was skipped, leaves the page or came out much smaller than the rest. The list opens the
+  editor right on the box, and it gets shorter as you save.
+- **CBZ export** for comic readers: a File type choice beside ZIP, in History, the Library and the reader.
+- **WebP pages** in a ZIP export: a new Page format choice, made for uploading to the web.
+- **Export in the reader** saves the open pages as ZIP, PDF or a `.kz` project; before, only as ZIP.
+
+### Changed
+
+- **Welcome tour:** every step has the same size, the texts are shorter, and choosing a translator scrolls to
+  what it needs. An arrow shows when there is more below.
+
+### Fixed
+
+- **Two balloons that run into each other** get their text in the middle of each one, not towards where they
+  meet. The text box of a balloon next to a drawing no longer takes in what lies outside its outline.
+- **Google Translate, DeepL and Yandex without a key** answer "too many requests" far less often: requests
+  keep a distance, a busy service is asked again after a few seconds, and Google gets a whole page in one request.
+  When a service cannot be reached, the message says that the network, a VPN or an ad blocker may block it.
+- **Google Translate without a key** works on networks where Google turned it down every time, even after days
+  without use. DeepL still turns some phones down: the message now says so, and Google, Bing and Yandex are asked first.
+- **Translating in the editor** shows which translator is being asked and says when another one took over
+  because the chosen one did not answer. It also shows the wait after a rate limit, sends the text OCR read
+  when the model turns out not to take pictures, and keeps answers whose box number the AI wrote differently.
+- **Sheets close when you pull them down** from their content too, not only from the handle or with a quick flick.
+- **Half-downloaded pictures** are marked as failed with "the picture is incomplete, download it again",
+  instead of being translated with a black lower half.
+
 ## [v3.5.0] - 2026-12-23
 
 ### Added
