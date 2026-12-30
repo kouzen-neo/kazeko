@@ -4,6 +4,35 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.5.6] - 2026-12-30
+
+### Added
+
+- **Kazeko is now Kaze TL,** the same name as on the computer. Only the name changed: the icon, your pages, settings,
+  Pro code and updates stay as they are, and it installs over Kazeko.
+- **Indonesian.** The app can be used in Indonesian; it follows the language of the phone. Choose System,
+  English or Indonesia in Settings > Appearance > App language, or in the phone's own language settings on
+  Android 13 and later. The language comics are translated into is a separate setting and does not change.
+- **Hayai inpainting** comes with the app and cleans text off art and screentones without a download. It is now
+  the Fast engine; LaMa stays as Accurate, for faces and fine lines.
+
+### Changed
+
+- Translating no longer asks about LaMa each time. It is asked for only when LaMa is chosen and not downloaded.
+- **OCR language Auto** reads each bubble with all of its models and takes the best reading, where it used to take
+  the first. Korean and Chinese comics gain most.
+
+### Fixed
+
+- Text that disappeared: a bubble is no longer erased when the translator sends back only marks for its words; it
+  is asked again. Drawings and sound effects misread as a single letter or number stay as drawn.
+- Bubbles that on-device OCR could not read get a second try, enlarged and with more contrast.
+- Tiny text: a narrow text box grows into the free space of its bubble, and words joined by marks
+  ("Setan...bunuh!", "Benar-benar") can go on the next line. Text never gets too small to read; what does not fit
+  is in the list of boxes to check.
+- Japanese and Chinese lines are joined without a space, and columns are read from right to left, so sentences
+  reach the translator whole.
+
 ## [v3.5.5] - 2026-12-29
 
 ### Added

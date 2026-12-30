@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kazeko" />
-  <h1>Kazeko</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kaze TL" />
+  <h1>Kaze TL</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kazeko/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeko?style=for-the-badge&color=teal" alt="Rilis Terbaru"></a>
@@ -15,7 +15,7 @@
   </p>
 </div>
 
-Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
+Kaze TL (dulu Kazeko) adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
 
 <div align="center">
   <table>
@@ -34,7 +34,7 @@ Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan ko
       <td align="center" width="20%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/settings-dark.webp"><img src="docs/screenshots/settings.webp" width="100%" alt="Pengaturan"></picture></td>
     </tr>
   </table>
-  <sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kazeko tidak berafiliasi dengan mereka.</sub>
+  <sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kaze TL tidak berafiliasi dengan mereka.</sub>
 </div>
 
 ---
@@ -48,11 +48,12 @@ Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan ko
 - **Google Translate offline (ML Kit)**: unduh bahasa tujuan sekali saja (35-50 MB per bahasa, ditambah bahasa komiknya kecuali Inggris) di Settings > Translation. Tanpa internet, key, atau batas, dan mengambil alih saat penerjemah lain tidak menjawab. Hasilnya paling kaku: tiap baris diterjemahkan sendiri lewat bahasa Inggris.
 - **Deteksi Balon dan Teks di Perangkat**: Kazeru Fast (sudah ada di aplikasi) atau Kazeru Accurate (unduhan 18 MB) menemukan balon kata dan teks di luar balon sekaligus, langsung di HP. Detektor YOLO lama, Kazeru Old, jadi unduhan opsional 52 MB.
 - **Multi-Script Local OCR**: Pengenalan teks Google ML Kit untuk Bahasa Jepang, Latin, Korea, dan Mandarin dengan kemampuan deteksi area teks bebas. Halaman dalam aksara lain (Sirilik, Arab, Thai) terdeteksi setelah selesai dan memunculkan saran mode Vision.
-- **Tipografi Cerdas & Inpainting**: Inpainting OpenCV multi-core tanpa jeda, pembungkusan teks kurva elips diamond, perataan vertikal optik, dan pemenggalan suku kata otomatis.
+- **Tampilan Bahasa Indonesia dan Inggris**: mengikuti bahasa HP, atau pilih sendiri di Settings > Appearance.
+- **Tipografi Cerdas & Inpainting**: Hayai (sudah ada di aplikasi) atau LaMa (unduhan opsional) untuk area bergambar dan OpenCV multi-core untuk balon polos, pembungkusan teks kurva elips diamond, perataan vertikal optik, dan pemenggalan suku kata otomatis.
 - **Reader & Editor Touch-up Bawaan**: Baca hasil per halaman atau scroll vertikal ala webtoon, dan ketuk balon kata mana pun untuk mengedit teks secara langsung.
 - **Editor Touch-up untuk HP**: Enam alat (Select, Brush, Inpaint, Text, Bubble, Picture) dengan panel ringkas yang bisa di-scroll. Hapus teks atau kembalikan gambar asli dengan kuas, atau kembalikan satu halaman sekaligus; gambar balon kata dengan ekor yang bisa ditarik; tambahkan gambar lalu atur crop, putar, transparansi, dan urutannya terhadap teks (PRO).
 - **Halaman Manual**: Lettering halaman tanpa menerjemahkan: pilih gambar dari Gallery atau Files, atau PDF, CBZ, ZIP, EPUB, lalu pindah antar halaman dengan panah yang otomatis menyimpan.
-- **File Proyek**: ekspor halaman dari Riwayat atau Library sebagai satu proyek `.kz` lalu lanjutkan mengeditnya di Kazeru di komputer, atau buka proyek dari Kazeru di sini (Manual > Files, atau "Buka dengan"; file `.kzrs` dari versi lama juga bisa). Kotak teks, balon, dan gambar tetap bisa diedit; yang hanya bisa ditampilkan Kazeru, seperti efek teks, disimpan untuk saat proyek dibuka lagi di sana.
+- **File Proyek**: ekspor halaman dari Riwayat atau Library sebagai satu proyek `.kz` lalu lanjutkan mengeditnya di Kaze TL di komputer, atau buka proyek dari komputer di sini (Manual > Files, atau "Buka dengan"; file `.kzrs` dari versi lama juga bisa). Kotak teks, balon, dan gambar tetap bisa diedit; yang hanya bisa ditampilkan Kaze TL, seperti efek teks, disimpan untuk saat proyek dibuka lagi di sana.
 - **Perlu Dicek**: chapter yang selesai menampilkan daftar kotak yang teksnya tidak muat, kosong, atau terlalu kecil; ketuk untuk membuka editor tepat di kotak itu.
 - **Ekspor**: halaman sebagai ZIP, CBZ untuk pembaca komik, atau PDF, dengan pilihan kualitas dan lebar halaman.
 - **Font**: 22 font komik bawaan (lisensi OFL atau Apache, Dekko sebagai bawaan). Pilih font dari chip Font di layar Terjemah (berlaku untuk file tunggal maupun batch) dengan pratinjau langsung, atau per balon di editor. Impor font `.ttf`, `.otf`, `.ttc` atau `.woff`, atau ZIP berisi font (folder dan ZIP di dalamnya ikut dicari).
