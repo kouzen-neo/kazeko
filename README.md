@@ -126,3 +126,9 @@ Kazeko is made possible by open-source technologies and community projects:
 ## Community
 
 Questions, bugs and ideas: [Discord](https://discord.gg/ghD2aAU6nM) or [Facebook](https://www.facebook.com/yannkiniku).
+
+---
+
+## Support
+
+If you like Kazeko, you can support it on [Ko-fi](https://ko-fi.com/kouzenakashi). Donations do not include a Pro code; Pro is sold on the [website](https://kazeko.kouzen.my.id/supporter/).

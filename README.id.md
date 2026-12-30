@@ -115,3 +115,9 @@ Unduh file APK rilis terbaru langsung dari **[GitHub Releases](https://github.co
 ## Komunitas
 
 Pertanyaan, bug dan ide: [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook](https://www.facebook.com/yannkiniku).
+
+---
+
+## Dukungan
+
+Jika Anda menyukai Kazeko, Anda bisa mendukungnya di [Ko-fi](https://ko-fi.com/kouzenakashi). Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeko.kouzen.my.id/id/supporter/).
