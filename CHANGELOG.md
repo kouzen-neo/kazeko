@@ -4,6 +4,17 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.5.7] - 2026-12-31
+
+### Fixed
+
+- **White remains around erased narration.** Lettering with a white outline over a wall or another light background
+  left the shape of its lines behind. The outline is now found there too, and the lines are erased as one area.
+  Erasing boxes in the editor finds the lettering the same way as a translation.
+- **Large captions were skipped** as if they were sound effects. Lines of large words are now read and translated;
+  logos and sound effects still stay as drawn.
+- **Tiny text in a roomy balloon** that runs into another one: the text now gets the whole balloon.
+
 ## [v3.5.6] - 2026-12-30
 
 ### Added
