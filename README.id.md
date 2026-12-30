@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kaze TL" />
-  <h1>Kaze TL</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Logo Kazeko" />
+  <h1>Kazeko</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kazeko/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeko?style=for-the-badge&color=teal" alt="Rilis Terbaru"></a>
@@ -15,7 +15,7 @@
   </p>
 </div>
 
-Kaze TL (dulu Kazeko) adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
+Kazeko adalah aplikasi Android untuk menerjemahkan manga, manhwa, manhua, dan komik secara otomatis. Balon kata dideteksi langsung di perangkat menggunakan AI (on-device), diterjemahkan via model LLM pilihan (atau 100% offline via GPU LiteRT), teks asli dihapus dengan rapi, dan hasil terjemahan di-render langsung ke halaman secara natural tanpa memerlukan akses root.
 
 <div align="center">
   <table>
@@ -34,7 +34,7 @@ Kaze TL (dulu Kazeko) adalah aplikasi Android untuk menerjemahkan manga, manhwa,
       <td align="center" width="20%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/settings-dark.webp"><img src="docs/screenshots/settings.webp" width="100%" alt="Pengaturan"></picture></td>
     </tr>
   </table>
-  <sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kaze TL tidak berafiliasi dengan mereka.</sub>
+  <sub>Halaman komik di tangkapan layar: Blue Archive © NEXON Games &amp; Yostar, hanya untuk menunjukkan aplikasinya. Kazeko tidak berafiliasi dengan mereka.</sub>
 </div>
 
 ---
@@ -53,7 +53,7 @@ Kaze TL (dulu Kazeko) adalah aplikasi Android untuk menerjemahkan manga, manhwa,
 - **Reader & Editor Touch-up Bawaan**: Baca hasil per halaman atau scroll vertikal ala webtoon, dan ketuk balon kata mana pun untuk mengedit teks secara langsung.
 - **Editor Touch-up untuk HP**: Enam alat (Select, Brush, Inpaint, Text, Bubble, Picture) dengan panel ringkas yang bisa di-scroll. Hapus teks atau kembalikan gambar asli dengan kuas, atau kembalikan satu halaman sekaligus; gambar balon kata dengan ekor yang bisa ditarik; tambahkan gambar lalu atur crop, putar, transparansi, dan urutannya terhadap teks (PRO).
 - **Halaman Manual**: Lettering halaman tanpa menerjemahkan: pilih gambar dari Gallery atau Files, atau PDF, CBZ, ZIP, EPUB, lalu pindah antar halaman dengan panah yang otomatis menyimpan.
-- **File Proyek**: ekspor halaman dari Riwayat atau Library sebagai satu proyek `.kz` lalu lanjutkan mengeditnya di Kaze TL di komputer, atau buka proyek dari komputer di sini (Manual > Files, atau "Buka dengan"; file `.kzrs` dari versi lama juga bisa). Kotak teks, balon, dan gambar tetap bisa diedit; yang hanya bisa ditampilkan Kaze TL, seperti efek teks, disimpan untuk saat proyek dibuka lagi di sana.
+- **File Proyek**: ekspor halaman dari Riwayat atau Library sebagai satu proyek `.kz` lalu lanjutkan mengeditnya di Kazeru di komputer, atau buka proyek dari Kazeru di sini (Manual > Files, atau "Buka dengan"; file `.kzrs` dari versi lama juga bisa). Kotak teks, balon, dan gambar tetap bisa diedit; yang hanya bisa ditampilkan Kazeru, seperti efek teks, disimpan untuk saat proyek dibuka lagi di sana.
 - **Perlu Dicek**: chapter yang selesai menampilkan daftar kotak yang teksnya tidak muat, kosong, atau terlalu kecil; ketuk untuk membuka editor tepat di kotak itu.
 - **Ekspor**: halaman sebagai ZIP, CBZ untuk pembaca komik, atau PDF, dengan pilihan kualitas dan lebar halaman.
 - **Font**: 22 font komik bawaan (lisensi OFL atau Apache, Dekko sebagai bawaan). Pilih font dari chip Font di layar Terjemah (berlaku untuk file tunggal maupun batch) dengan pratinjau langsung, atau per balon di editor. Impor font `.ttf`, `.otf`, `.ttc` atau `.woff`, atau ZIP berisi font (folder dan ZIP di dalamnya ikut dicari).

@@ -8,8 +8,6 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- **Kazeko is now Kaze TL,** the same name as on the computer. Only the name changed: the icon, your pages, settings,
-  Pro code and updates stay as they are, and it installs over Kazeko.
 - **Indonesian.** The app can be used in Indonesian; it follows the language of the phone. Choose System,
   English or Indonesia in Settings > Appearance > App language, or in the phone's own language settings on
   Android 13 and later. The language comics are translated into is a separate setting and does not change.

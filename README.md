@@ -1,6 +1,6 @@
 <div align="center">
-  <img src="docs/assets/app_icon.png" width="100" alt="Kaze TL Logo" />
-  <h1>Kaze TL</h1>
+  <img src="docs/assets/app_icon.png" width="100" alt="Kazeko Logo" />
+  <h1>Kazeko</h1>
 
   <p>
     <a href="https://github.com/kouzen-neo/kazeko/releases"><img src="https://img.shields.io/github/v/release/kouzen-neo/kazeko?style=for-the-badge&color=teal" alt="Latest Release"></a>
@@ -15,7 +15,7 @@
   </p>
 </div>
 
-Kaze TL (formerly Kazeko) is a native Android application for automatic manga and comic translation. It detects speech bubbles on-page using on-device AI, translates text using your preferred LLM provider (or 100% offline via LiteRT on-device GPU models), erases original Japanese/Korean/Chinese text strokes, and renders natural, styled translations directly onto the page.
+Kazeko is a native Android application for automatic manga and comic translation. It detects speech bubbles on-page using on-device AI, translates text using your preferred LLM provider (or 100% offline via LiteRT on-device GPU models), erases original Japanese/Korean/Chinese text strokes, and renders natural, styled translations directly onto the page.
 
 <div align="center">
   <table>
@@ -34,7 +34,7 @@ Kaze TL (formerly Kazeko) is a native Android application for automatic manga an
       <td align="center" width="20%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/settings-dark.webp"><img src="docs/screenshots/settings.webp" width="100%" alt="Settings"></picture></td>
     </tr>
   </table>
-  <sub>Comic pages in the screenshots: Blue Archive © NEXON Games &amp; Yostar, shown only to demonstrate the app. Kaze TL is not affiliated with them.</sub>
+  <sub>Comic pages in the screenshots: Blue Archive © NEXON Games &amp; Yostar, shown only to demonstrate the app. Kazeko is not affiliated with them.</sub>
 </div>
 
 ---
@@ -55,7 +55,7 @@ Kaze TL (formerly Kazeko) is a native Android application for automatic manga an
 - **Manual Pages**: Letter pages by hand without translating: pick images from Gallery or Files, or a PDF, CBZ, ZIP or EPUB, and move between the pages with arrows that save as you go.
 - **Boxes to Check**: a finished chapter lists the boxes with text that does not fit, is missing or came out very small; a tap opens the editor on that box.
 - **Export**: pages as ZIP, CBZ for comic readers, or PDF, with a choice of quality and page width.
-- **Project Files**: export pages from History or the Library as one `.kz` project and go on editing them in Kaze TL on a computer, or open a project from the computer here (Manual > Files, or "Open with"; `.kzrs` files from older versions too). Text boxes, bubbles and pictures stay editable; what only Kaze TL can show, such as text effects, is kept for the way back.
+- **Project Files**: export pages from History or the Library as one `.kz` project and go on editing them in Kazeru on a computer, or open a project from Kazeru here (Manual > Files, or "Open with"; `.kzrs` files from older versions too). Text boxes, bubbles and pictures stay editable; what only Kazeru can show, such as text effects, is kept for the way back.
 - **Fonts**: 22 bundled comic fonts (OFL or Apache licensed, Dekko by default). Pick the lettering font from the Font chip on the Translate screen (it applies to single files and batches) with a live preview, or per bubble in the editor. Import `.ttf`, `.otf`, `.ttc` or `.woff` fonts, or a ZIP bundle of them (folders and ZIPs inside are searched).
 - **Library**: translated chapters filed by title as a grid of covers. Chapters sent from Kazetsumi keep their manga title, chapter name and cover; other runs are filed by the name you give them in History. Any cover can be replaced with a picture of your own. Long-press a title to select titles, then export them as one ZIP, PDF or project, or delete them. In History, runs from Kazetsumi show the manga title (or the chapter when no title was sent), and other runs show "Batch" and their time; a single page shows its file name. Chapters from Kazetsumi are saved in Download/KZKT under "Series - Chapter" instead of the date.
 - **Instant PDF Reader**: Lazy-loaded page-by-page rendering for large translated PDF documents. Translated PDF pages can be edited from the reader and the PDF is rebuilt.
@@ -114,7 +114,7 @@ Grab the latest APK directly from **[GitHub Releases](https://github.com/kouzen-
 
 ## Open-Source Acknowledgments
 
-Kaze TL is made possible by open-source technologies and community projects:
+Kazeko is made possible by open-source technologies and community projects:
 
 - [Google AI Edge LiteRT](https://ai.google.dev/edge/litert) for on-device LLM acceleration.
 - [OpenCV Android SDK](https://opencv.org/) for computer vision and inpainting.
