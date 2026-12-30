@@ -121,5 +121,6 @@ Pertanyaan, bug dan ide: [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook
 ## Dukungan
 
 <a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Dukung di Ko-fi"></a>
+<a href="https://github.com/kouzen-neo/kouzen-neo/blob/main/images/qris.png"><img src="https://raw.githubusercontent.com/kouzen-neo/kouzen-neo/main/images/qris-button.png" height="36" alt="Dukung dengan QRIS"></a>
 
 Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeko.kouzen.my.id/id/supporter/).
