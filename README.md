@@ -131,4 +131,6 @@ Questions, bugs and ideas: [Discord](https://discord.gg/ghD2aAU6nM) or [Facebook
 
 ## Support
 
-If you like Kazeko, you can support it on [Ko-fi](https://ko-fi.com/kouzenakashi). Donations do not include a Pro code; Pro is sold on the [website](https://kazeko.kouzen.my.id/supporter/).
+<a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Support me on Ko-fi"></a>
+
+Donations do not include a Pro code; Pro is sold on the [website](https://kazeko.kouzen.my.id/supporter/).

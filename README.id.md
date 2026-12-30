@@ -120,4 +120,6 @@ Pertanyaan, bug dan ide: [Discord](https://discord.gg/ghD2aAU6nM) atau [Facebook
 
 ## Dukungan
 
-Jika Anda menyukai Kazeko, Anda bisa mendukungnya di [Ko-fi](https://ko-fi.com/kouzenakashi). Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeko.kouzen.my.id/id/supporter/).
+<a href="https://ko-fi.com/kouzenakashi"><img src="https://ko-fi.com/img/githubbutton_sm.svg" height="36" alt="Dukung di Ko-fi"></a>
+
+Donasi tidak termasuk kode Pro; Pro dijual di [website](https://kazeko.kouzen.my.id/id/supporter/).
