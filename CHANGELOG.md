@@ -4,6 +4,24 @@ All notable changes to KZKT are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [v3.5.8] - 2027-01-01
+
+### Changed
+
+- **Kazeko no longer asks you to download LaMa** before a translation or in the editor. Hayai, which comes with the
+  app, erases the text. LaMa is still there for who wants it, in Settings > Text Inpainting. If you already have it,
+  nothing changes.
+- **Hayai loads when the app opens**, in the background, so the first page does not wait for it.
+- **Translation Logs shows the log lines only.** The summary is gone; the pages above already show how each one went.
+
+### Fixed
+
+- **A bubble added to a box on a balloon has the size of that balloon**, not 12% more around it.
+- **Progress and time left.** Pages now count one by one as they are finished, instead of six at a time, and appear in
+  the results right away. The time left counts down between them instead of going up.
+- **The translation log is in order.** Requests start and are answered in the order of their numbers, and the pages of
+  the next group come after those of the group at work.
+
 ## [v3.5.7] - 2026-12-31
 
 ### Fixed
